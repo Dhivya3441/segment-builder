@@ -1,0 +1,276 @@
+.container {
+  display: flex;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+ .left-panel {
+  position: fixed;       
+  top: 0;
+  left: 0;
+  width: 100%;           
+  height: 100vh;        
+  background-color: #a8a8a8;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;      
+  transition: all 0.3s ease;
+}
+
+
+.left-header {
+  background-color: #a8a8a8;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.back-arrow {
+  color: #6b6b6b;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.left-title {
+  color: #6b6b6b;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.left-content {
+  padding: 80px 40px;
+}
+
+.save-button {
+  background-color: transparent;
+  border: 3px solid #fff;
+  color: #fff;
+  padding: 18px 50px;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 30%;
+  height: 100%;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  z-index: 2000;
+}
+
+.modal {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+}
+
+
+.modal-header {
+  background-color: #3fb5b5;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.modal-title {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.modal-content {
+  flex: 1;
+  padding: 30px 40px;
+  overflow-y: auto;
+}
+
+.input-section {
+  margin-bottom: 25px;
+}
+
+.label {
+  display: block;
+  color: #333;
+  font-size: 15px;
+  margin-bottom: 12px;
+  font-weight: 400;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.helper-text {
+  color: #666;
+  font-size: 19px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.trait-legend {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 30px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.trait-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #666;
+}
+
+.trait-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.trait-dot.green {
+  background-color: #4caf50;
+}
+
+.trait-dot.pink {
+  background-color: #e91e63;
+}
+
+.trait-dot.gray {
+  background-color: #ccc;
+}
+
+.blue-box {
+  /* border: 2px solid #5cb3e0; */
+  border-radius: 6px;
+  padding: 20px;
+  background-color: #f8fcff;
+}
+
+.schema-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.schema-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.schema-dot.green {
+  background-color: #4caf50;
+}
+
+.schema-dot.pink {
+  background-color: #e91e63;
+}
+
+.schema-dot.gray {
+  background-color: #ccc;
+}
+
+.schema-select {
+  flex: 1;
+  padding: 10px 16px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  outline: none;
+  cursor: pointer;
+}
+
+.remove-button {
+  width: 40px;
+  height: 36px;
+  background-color: #f3faf2;
+  /* background-color: #dfe3e6; */
+  border: none;
+  border-radius: 3px;
+  color: #5a6872;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.add-schema-link {
+  background: none;
+  border: none;
+  color: #4db899;
+  cursor: pointer;
+  padding: 8px 0;
+  margin-bottom: 30px;
+  row-gap: 2px;
+  text-decoration: underline;
+}
+
+.footer {
+  position: absolute; 
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px; 
+  padding: 20px 20px;
+  background-color: #f5f5f5;
+  box-sizing: border-box; 
+}
+
+.save-segment-button {
+  background-color: #4db899;
+  color: #fff;
+  border: none;
+  padding: 14px 32px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancel-button {
+  background-color: transparent;
+  background-color: #fff;
+  color: #e74c3c;
+  border: none;
+  padding: 14px 20px;
+  font-size: 15px;
+  cursor: pointer;
+}
